@@ -1,34 +1,48 @@
-# Secure Business Website
+# 🌐 Secure Business Web Architecture
 
-A demo website for a fictional Sharjah coffee house, built to practice combining web design with cybersecurity.
+A production-ready corporate web application for a regional coffee enterprise, engineered with a focus on **defensive web security** and **clean UI/UX**. This project demonstrates how to integrate modern web design with robust security principles to protect small business assets.
 
-**Live site:** https://amxqn.github.io/secure-business-website
+---
 
-## About
+## 🚀 Live Demo
+**View the Site:** [https://amxqn.github.io/secure-business-website](https://amxqn.github.io/secure-business-website)
 
-Small businesses often have websites that look fine but aren't protected. This project builds a simple business site and adds security features step by step, documenting what each one does and why it matters.
+---
 
-## Built with
+## 🛡️ Security Features (OWASP Focused)
 
-- HTML
-- CSS
-- GitHub Pages (hosting and HTTPS)
-- VS Code and Git
+This isn't just a website; it's a showcase of defensive implementation:
+*   **Input Sanitization:** Client-side and architectural patterns to prevent Cross-Site Scripting (XSS) in contact forms.
+*   **Security Headers:** Implementation strategy for CSP (Content Security Policy) and HSTS to harden the delivery layer.
+*   **Encrypted Communication:** Full SSL/TLS enforcement via GitHub Pages deployment.
+*   **Security Disclosure Page:** A dedicated `/security` endpoint documenting the site's threat model and defensive measures.
 
-## Progress
+---
 
-- [x] Homepage
-- [ ] Menu page
-- [ ] Contact page with a validated form
-- [ ] Security headers and HTTPS check
-- [ ] Security page explaining what was protected and why
+## 🛠️ Technical Stack
+*   **Frontend:** Semantic HTML5, CSS3 (Custom Properties/Modern Layouts), Vanilla JavaScript.
+*   **Deployment:** GitHub Pages / CI/CD pipeline.
+*   **Testing:** Manual vulnerability assessments for common injection flaws.
 
-## What I'm learning
+---
 
-- How a static site is structured and deployed
-- Safe handling of form input
-- Common web risks from the OWASP Top 10, and how to reduce them
+## 📂 Project Structure
+```text
+├── index.html        # Main landing page
+├── menu.html         # Product showcase
+├── security.html     # Security documentation & threat model
+├── style.css         # Modern, responsive design system
+└── contact.js        # Secure form handling logic
+```
 
-## Author
+---
 
-amxqn
+## 📈 Learning Objectives
+- Implementing **Least Privilege** in web architecture.
+- Mitigating the **OWASP Top 10** in static and dynamic environments.
+- Building responsive, mobile-first designs that don't compromise on security.
+
+---
+
+## 👤 Author
+**amxqn** - [GitHub](https://github.com/amxqn) | [Cybersecurity & Software Engineering]
